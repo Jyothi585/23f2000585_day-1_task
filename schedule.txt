@@ -1,5 +1,5 @@
 Schedule
 Monday: Git Basics
 Tuesday: Branching Practice
-Wednesday: Merge conflict
+Wednesday: Merge conflict practice session
 Thursday: GitHub Push
