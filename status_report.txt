@@ -1,3 +1,5 @@
 Project status: Active
 Pending Tasks: 3
 Completed Tasks:2
+Current sprint: Git practice sprint
+Progress percentage: 70%
