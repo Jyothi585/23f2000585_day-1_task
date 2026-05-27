@@ -1,0 +1,4 @@
+Tasks
+1. Complete Git setup.
+2. Learn branching.
+3. Push repository to GitHub
